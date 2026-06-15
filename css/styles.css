@@ -1,0 +1,138 @@
+:root{
+  --accent:#0d6efd;
+  --bg:#f4f7fb;
+  --card:#ffffff;
+  --text:#1f2937;
+  --muted:#6b7280;
+}
+*{box-sizing:border-box;}
+html, body{margin:0; padding:0; min-height:100%; background:var(--bg); color:var(--text); font-family:Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;}
+body{position:relative; padding-bottom:3rem;}
+.container{max-width:960px; margin:0 auto;}
+.top-nav{margin-bottom:1rem;}
+.top-nav a{font-size:.95rem; padding:.7rem 1rem; border-radius:.75rem; text-decoration:none; color:var(--accent); border:1px solid rgba(13,110,253,.25);} 
+.top-nav a:hover{background:rgba(13,110,253,.08);} 
+.header-banner{background:#000; color:#fff; padding:.6rem 1rem; border-radius:1rem;}
+.header-banner .top-nav a{color:#fff; border-color:rgba(255,255,255,.15);}
+.header-banner .top-nav a:hover{background:rgba(255,255,255,.04);} 
+.lang-switch{background:transparent; padding:0; border-radius:999px; box-shadow:none;}
+.lang-switch .muted{color:rgba(255,255,255,.9); font-weight:500;}
+.lang-switch .lang-btn{background:#fff; color:#111; border:1px solid rgba(0,0,0,.06); padding:6px 10px; border-radius:999px; transition:transform .12s ease, background .12s ease, color .12s ease; cursor:pointer;}
+.lang-switch .lang-btn:hover{transform:scale(1.04);} 
+.lang-switch .lang-btn.active{background:var(--accent); color:#fff; border-color:var(--accent);} 
+.hero{padding:2rem 1rem; background:linear-gradient(135deg, rgba(13,110,253,.12), rgba(59,130,246,.08)); border-radius:1.25rem; margin-bottom:2rem;}
+.hero-call{margin:0; font-size:1.2rem; color:var(--accent);}
+main section{margin-bottom:2rem;}
+main section h2{font-size:1.45rem; margin-bottom:1rem;}
+main section ul{padding-left:1.15rem;}
+main section ul li{margin-bottom:.65rem; line-height:1.6;}
+.card-section{background:#fff; border-radius:1rem; padding:1.25rem 1.5rem; box-shadow:0 18px 50px rgba(15,23,42,.06); margin-bottom:1rem;}
+.card-section h3{margin-top:0; font-size:1.1rem; color:#111827;}
+.card-section time{display:block; margin-bottom:.85rem; color:var(--muted);}
+#formation_section, #experience_section, #courses_section, #contact_section{background:#fff; border-radius:1rem; padding:1.5rem 1.75rem; box-shadow:0 18px 50px rgba(15,23,42,.05);} 
+
+/* Highlighted section style used across key sections */
+.highlight-section{
+  --section-bg: linear-gradient(135deg, #071428 0%, #0b1930 60%);
+  --section-text: #eef6ff;
+  background: var(--section-bg);
+  color: var(--section-text);
+  border-radius:1rem;
+  padding:1.75rem 2rem;
+  box-shadow: 0 30px 80px rgba(2,6,23,0.65);
+  border-left:6px solid var(--accent);
+  background-image: radial-gradient(rgba(255,255,255,0.01) 1px, transparent 1px), linear-gradient(135deg, rgba(3,7,18,0.9), rgba(4,8,20,0.88));
+  background-size: 14px 14px, auto;
+}
+.highlight-section h2{color:var(--section-text);} 
+.highlight-section ul li{color:rgba(255,255,255,0.9);} 
+.highlight-section .card-section{background:transparent; box-shadow:none;}
+
+/* Light variant: use same visual style but allow black text on a lighter blue background */
+.highlight-section--light{
+  --section-bg: #ffffff;
+  --section-text: #071428;
+  background: var(--section-bg) !important;
+  background-image: radial-gradient(rgba(0,0,0,0.02) 1px, transparent 1px), var(--section-bg) !important;
+  background-size: 14px 14px, auto !important;
+}
+.highlight-section .btn{font-weight:700}
+.contact-ctas .btn-lg{padding:.75rem 1.1rem; font-size:1rem}
+.contact-ctas .btn-outline-light{border-color:rgba(255,255,255,.25); color:#fff}
+
+/* Ensure CTA buttons are highly readable on dark gradient backgrounds */
+.contact-ctas .btn{display:inline-flex; align-items:center; gap:.6rem;}
+.contact-ctas .btn-success,
+.contact-ctas .btn-outline-light{
+  background: linear-gradient(135deg, var(--accent) 0%, #3b82f6 100%) !important;
+  color: #000 !important;
+  border: none !important;
+  box-shadow: 0 12px 36px rgba(11,66,198,0.18) !important;
+}
+.contact-ctas .btn-success:hover,
+.contact-ctas .btn-outline-light:hover{
+  filter:brightness(.95);
+}
+#formation_section ul, #courses_section ul, #skills_list{padding-left:1.25rem;}
+#competencies_title + ul li{margin-bottom:.75rem;}
+#contact_section ul{padding-left:0;}
+#contact_section ul li{margin-bottom:.75rem;}
+.site-credit{position:absolute; bottom:1rem; left:1rem; font-size:.9rem; color:var(--muted);}
+
+/* Matrix binary background canvas */
+#matrix-canvas{position:fixed; inset:0; width:100%; height:100%; z-index:0; display:block;}
+/* ensure main content sits above the background */
+header, main, .site-credit{position:relative; z-index:2;}
+.header-banner{z-index:3;}
+.bg-computer{position:absolute; inset:0; display:flex; align-items:center; justify-content:center; pointer-events:none; z-index:1;}
+.computer-svg{max-width:320px; opacity:0.18;}
+
+.lang-switch .flag-label{margin-left:.45rem; font-weight:600;}
+.lang-switch .flag{display:inline-block; vertical-align:middle}
+.lang-switch .lang-btn{display:inline-flex; align-items:center; gap:.5rem}
+
+/* Ensure highlighted-light sections use black text and icons inherit the color */
+.highlight-section--light,
+.highlight-section--light h1,
+.highlight-section--light h2,
+.highlight-section--light h3,
+.highlight-section--light h4,
+.highlight-section--light p,
+.highlight-section--light li,
+.highlight-section--light strong,
+.highlight-section--light span,
+.highlight-section--light a,
+.highlight-section--light .btn-text {
+  color: var(--section-text) !important;
+}
+
+/* Make SVG icons follow the text color */
+.highlight-section--light svg,
+.highlight-section--light .cta-icon,
+.highlight-section--light .cta-icon path,
+.highlight-section--light svg path {
+  fill: currentColor !important;
+  color: currentColor !important;
+}
+
+/* Ensure CTA outline-light button shows correctly on light variant */
+.highlight-section--light .contact-ctas .btn-outline-light{
+  background: linear-gradient(135deg, var(--accent) 0%, #3b82f6 100%) !important;
+  color: var(--section-text) !important;
+  border: none !important;
+}
+
+/* WhatsApp icon - green color for instant recognition */
+#whatsapp_link .cta-icon,
+#whatsapp_link .cta-icon path {
+  fill: #25D366 !important;
+  color: #25D366 !important;
+}
+
+/* Email icon - gray color for professional look */
+#email_link .cta-icon,
+#email_link .cta-icon path {
+  fill: #64748b !important;
+  color: #64748b !important;
+}
+

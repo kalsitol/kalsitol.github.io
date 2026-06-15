@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="pt">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Currículo - Kelvin Augusto dos Santos</title>
+  <link href="bootstrap-5.3.8-dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="css/styles.css" rel="stylesheet">
+</head>
+<body>
+  <canvas id="matrix-canvas"></canvas>
+  <header class="container py-4 position-relative">
+    <div class="header-banner py-2 mb-3 d-flex justify-content-between align-items-center">
+      <div class="top-nav d-flex justify-content-center gap-2">
+        <a href="#experience_section" class="btn btn-outline-light" data-text="nav_experience">Experiências</a>
+        <a href="#courses_section" class="btn btn-outline-light" data-text="nav_courses">Certificado de Cursos</a>
+        <a href="#contact_section" class="btn btn-outline-light" data-text="nav_contact">Contato</a>
+      </div>
+      <div class="lang-wrap ms-3">
+          <div class="lang-switch d-flex gap-2 align-items-center">
+            <span class="muted me-1" id="lang_label" data-text="langLabel">Idioma:</span>
+            <button class="lang-btn" data-lang="pt">
+              <svg class="flag flag-br" width="20" height="14" viewBox="0 0 20 14" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <rect width="20" height="14" fill="#009739"/>
+                <polygon points="10,1 15.5,7 10,13 4.5,7" fill="#ffdf00"/>
+                <circle cx="10" cy="7" r="3" fill="#002776"/>
+              </svg>
+              <span class="flag-label">PT</span>
+            </button>
+            <button class="lang-btn" data-lang="en">
+              <svg class="flag flag-us" width="20" height="14" viewBox="0 0 20 14" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <rect width="20" height="14" fill="#b22234"/>
+                <g fill="#fff">
+                  <rect y="2" width="20" height="2"/>
+                  <rect y="6" width="20" height="2"/>
+                  <rect y="10" width="20" height="2"/>
+                </g>
+                <rect width="8" height="6" fill="#3c5aa6"/>
+              </svg>
+              <span class="flag-label">EN</span>
+            </button>
+          </div>
+      </div>
+    </div>
+
+    <div class="hero text-center mb-5">
+      <p class="hero-call" data-text="hero_call">Veja meu contato ao final da página</p>
+      <div class="bg-computer" aria-hidden="true">
+        <!-- simple SVG computer icon as decorative central element -->
+        <svg width="240" height="160" viewBox="0 0 240 160" xmlns="http://www.w3.org/2000/svg" class="computer-svg">
+          <rect x="12" y="12" width="216" height="120" rx="8" fill="#0f172a" opacity="0.12"/>
+          <rect x="28" y="30" width="184" height="84" rx="6" fill="#071127" opacity="0.14"/>
+          <rect x="36" y="40" width="168" height="60" rx="4" fill="#fff" opacity="0.03"/>
+          <rect x="84" y="106" width="72" height="8" rx="3" fill="#0f172a" opacity="0.12"/>
+        </svg>
+      </div>
+    </div>
+  </header>
+
+  <main class="container mb-5">
+    <section class="mb-4 highlight-section highlight-section--light" id="formation_section">
+      <h2 id="formation_title" data-text="formation_title">Formação Acadêmica</h2>
+      <ul id="formation_list">
+        <li data-text="formation_1">Tecnólogo em Análise e Desenvolvimento de Sistemas – UNIP (finalizado)</li>
+        <li data-text="formation_2">Técnico em Eletroeletrônica – SENAI</li>
+        <li data-text="formation_3">Ensino Médio completo</li>
+      </ul>
+    </section>
+
+    <section class="mb-4 highlight-section highlight-section--light" id="experience_section">
+      <h2 id="experience_title" data-text="experience_title">Experiência Profissional</h2>
+      <div id="experience_list">
+        <article class="mb-3 card-section">
+          <h3 data-text="exp_1_title">Agente de Organização Escolar (AOE/PROATEC) – Rede Estadual</h3>
+          <time data-text="exp_1_time">2023 – 2024</time>
+          <ul>
+            <li data-text="exp_1_bullet_1">Apoio à organização escolar, atendimento a pais e comunidade.</li>
+            <li data-text="exp_1_bullet_2">Suporte em tecnologia (notebooks, Chromebooks, rede).</li>
+            <li data-text="exp_1_bullet_3">Auxílio na disciplina e segurança dos alunos.</li>
+          </ul>
+        </article>
+
+        <article class="mb-3 card-section">
+          <h3 data-text="exp_2_title">Auxiliar de Estágio – Prefeitura (Tratamento de Água e Esgoto)</h3>
+          <time data-text="exp_2_time">2020 – 2022</time>
+          <ul>
+            <li data-text="exp_2_bullet_1">Coleta e análise laboratorial de água (pH, cloro, flúor, bactérias).</li>
+            <li data-text="exp_2_bullet_2">Apoio em relatórios utilizando pacote Office.</li>
+            <li data-text="exp_2_bullet_3">Atendimento à população para controle da qualidade da água.</li>
+          </ul>
+        </article>
+
+        <article class="mb-3 card-section">
+          <h3 data-text="exp_3_title">Eletricista Júnior – Grupo ATM</h3>
+          <time data-text="exp_3_time">2022</time>
+          <ul>
+            <li data-text="exp_3_bullet_1">Montagem de carregadores para carros e motos elétricas.</li>
+            <li data-text="exp_3_bullet_2">Instalação e manutenção elétrica em bancadas e tomadas.</li>
+            <li data-text="exp_3_bullet_3">Soldagem eletrônica e instalações externas.</li>
+          </ul>
+        </article>
+
+        <article class="mb-3 card-section">
+          <h3 data-text="exp_4_title">Técnico em Eletroeletrônica – SENAI Antonio Devisate</h3>
+          <time data-text="exp_4_time">2018 – 2019</time>
+          <ul>
+            <li data-text="exp_4_bullet_1">Identificação de falhas em circuitos elétricos.</li>
+            <li data-text="exp_4_bullet_2">Desenvolvimento de projetos no AutoCAD.</li>
+            <li data-text="exp_4_bullet_3">Montagem de circuitos e planilhas no Excel.</li>
+          </ul>
+        </article>
+
+        <article class="mb-3 card-section">
+          <h3 data-text="exp_5_title">Operador de Caixa / Pesquisador / Fiscal de Caixa – Amigão Supermercados</h3>
+          <time data-text="exp_5_time">2024 – atual</time>
+          <ul>
+            <li data-text="exp_5_bullet_1">Realização de pesquisa de mercado e comparação de preços com concorrentes para apoiar decisões comerciais.</li>
+            <li data-text="exp_5_bullet_2">Utilização do sistema Flex no acompanhamento de atividades internas.</li>
+            <li data-text="exp_5_bullet_3">Atuação no apoio ao caixa e demais setores, garantindo agilidade nas operações.</li>
+            <li data-text="exp_5_bullet_4">Suporte técnico em computadores e impressoras, solucionando falhas e realizando ajustes.</li>
+            <li data-text="exp_5_bullet_5">Responsável por destravar e dar suporte ao PDV em casos de falhas no sistema.</li>
+            <li data-text="exp_5_bullet_6">Utilizo Word e Excel para elaboração de relatórios e organização de informações.</li>
+            <li data-text="exp_5_bullet_7">Liderança e coordenação de equipe com aproximadamente 20 colaboradores na frente de caixa.</li>
+            <li data-text="exp_5_bullet_8">Responsável pelo suporte operacional e tecnológico da frente de caixa.</li>
+            <li data-text="exp_5_bullet_9">Abertura e acompanhamento de chamados emergenciais através do sistema DESK.</li>
+            <li data-text="exp_5_bullet_10">Atendimento e resolução de demandas de clientes relacionadas a preços, notas fiscais, devoluções e suporte fiscal.</li>
+            <li data-text="exp_5_bullet_11">Responsável pelo controle e movimentação de valores da loja, incluindo conferência financeira.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="mb-4 highlight-section highlight-section--light" id="courses_section">
+      <h2 id="complementary_title" data-text="complementary_title">Certificado de Cursos</h2>
+      <ul id="complementary_list">
+        <li data-text="complementary_1">Competência Transversal: Tecnologia da Informação e Comunicação – SENAI</li>
+        <li data-text="complementary_2">Competência Transversal: Consumo Consciente de Energia – SENAI</li>
+        <li data-text="complementary_3">Competência Transversal: Finanças Pessoais – SENAI</li>
+        <li data-text="complementary_4">Empreendedorismo – SENAI</li>
+        <li data-text="complementary_5">Cursos Online – Alura / Gemini</li>
+      </ul>
+    </section>
+
+    <section class="mb-4 highlight-section highlight-section--light" id="competencies_section">
+      <h2 id="competencies_title" data-text="competencies_title">Competências</h2>
+      <ul id="skills_list">
+        <li data-text="skills_1">Informática: Pacote Office, AutoCAD, Excel, Internet</li>
+        <li data-text="skills_2">Habilidades: Atendimento ao público, organização escolar, suporte técnico, liderança de equipe, gestão de atendimento ao cliente, resolução de conflitos, controle financeiro e conferência de caixa, suporte operacional e tecnológico, organização e agilidade operacional, emissão de notas fiscais e processos de devolução, trabalho sob pressão.</li>
+        <li data-text="skills_3">Conhecimentos: Eletroeletrônica, manutenção de computadores, programação, SQL Server.</li>
+      </ul>
+    </section>
+
+    <section class="mb-4 highlight-section highlight-section--light" id="contact_section">
+      <h2 id="contact_title" data-text="contact_title">Contato</h2>
+      <ul class="list-unstyled">
+        <li><strong id="phone_label" data-text="phone_label">Telefone:</strong> <span id="phone">17 997811437</span></li>
+        <li><strong id="email_label" data-text="email_label">Email:</strong> <span id="email">kelvin_augustosantos@hotmail.com</span></li>
+      </ul>
+      <div class="contact-ctas mt-3">
+        <a id="whatsapp_link" class="btn btn-success btn-lg me-2" target="_blank" rel="noopener" href="https://wa.me/5517997811437?text=Ol%C3%A1">
+          <!-- WhatsApp SVG icon -->
+          <svg width="20" height="20" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" class="cta-icon">
+            <path d="M20.52 3.48A11.88 11.88 0 0012 0C5.373 0 .093 5.28.093 11.906c0 2.093.547 4.137 1.586 5.94L0 24l6.38-1.667A11.88 11.88 0 0012 24c6.627 0 11.906-5.28 11.906-11.906 0-3.18-1.24-6.166-3.386-8.414z" opacity="0.05"/>
+            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.1-.472-.149-.672.149s-.768.967-.94 1.167c-.173.199-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.885-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.607.134-.132.297-.347.446-.52.149-.173.198-.297.298-.497.099-.199.05-.373-.025-.522-.075-.149-.672-1.617-.92-2.215-.242-.579-.487-.5-.672-.51l-.573-.01c-.198 0-.52.074-.793.373s-1.04 1.016-1.04 2.479 1.064 2.876 1.212 3.074c.149.199 2.095 3.2 5.077 4.487 0 0 .349.146.625.146.273 0 .444-.05.602-.149.149-.099 1.758-.812 2.006-1.007.248-.198.248-.367.173-.52-.074-.148-.272-.247-.569-.397z"/>
+          </svg>
+          <span class="btn-text" data-text="cta_whatsapp">WhatsApp</span>
+        </a>
+        <a id="email_link" class="btn btn-outline-light btn-lg" href="mailto:kelvin_augustosantos@hotmail.com?subject=Contato">
+          <!-- Email SVG icon -->
+          <svg width="20" height="20" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" class="cta-icon">
+            <path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.89 2 1.99 2H20c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2z" opacity="0.06"/>
+            <path d="M20 8.69l-8 5.33-8-5.33V6l8 5 8-5v2.69z"/>
+          </svg>
+          <span class="btn-text" data-text="cta_email">Enviar Email</span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <div class="site-credit">Kelvin Augusto dos Santos</div>
+  <script src="js/script.js"></script>
+</body>
+</html>
